@@ -1,0 +1,65 @@
+# 📊 Netflix Dashboard (Power BI)
+
+This project presents an interactive **Netflix Dashboard** built using **Power BI**.  
+It provides insights into the distribution of Movies and TV Shows, ratings, release years, directors, and country-wise availability on Netflix.
+
+---
+
+## 🚀 Features / KPIs
+
+- **Total Shows**: 8,804  
+- **Movies**: 6,128  
+- **TV Shows**: 2,676  
+- **Total Directors**: 4,402  
+
+### 📌 Visual Insights:
+- **Total Shows by Type** (Movies vs TV Shows)  
+- **Trend of Content Released** over the years  
+- **Total Directors Analysis** (Movies vs TV Shows)  
+- **Content Rating Distribution** (TV-MA, TV-14, PG, etc.)  
+- **Country-wise Distribution** of Netflix content  
+
+---
+
+## 🖼️ Dashboard Preview
+
+![Netflix Dashboard](9e56d581-e324-49af-be7a-3843aa08c705.jpg)
+
+---
+
+## 🛠️ Tools & Technologies Used
+- **Power BI** – Dashboard creation & visualization  
+- **Microsoft Excel / CSV Dataset** – Data source  
+- **Power Query** – Data cleaning & transformation  
+- **DAX (Data Analysis Expressions)** – Measures & calculations  
+
+---
+
+## 📂 Dataset
+The dataset contains information about Netflix Movies & TV Shows, including:  
+- Title, Director, Cast  
+- Country  
+- Release Year  
+- Rating  
+- Type (Movie / TV Show)  
+
+---
+
+## 📈 Insights
+- Netflix has **more Movies (69.6%)** compared to TV Shows (30.4%).  
+- Content release has grown significantly after **2000**.  
+- The most common content ratings are **TV-MA** and **TV-14**.  
+- Netflix has strong global coverage, with a wide presence across all continents.  
+
+---
+
+## 🔮 Future Scope
+- Add filters for **genre** and **duration**.  
+- Compare Netflix data with **competitors (Prime, Disney+, etc.)**.  
+- Predict trends using **Machine Learning integration**.  
+
+---
+
+## 📌 Author
+👩‍💻 Developed by Nichenakolla Sri Pragnya  
+📅 Year: 2025  
